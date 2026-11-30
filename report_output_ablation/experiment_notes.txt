@@ -1,0 +1,21 @@
+FAIR LOSS x KNN ABLATION OF LINEAR SVM
+
+Dataset: breast_cancer. Splits/seeds: 10. Test size: 0.2.
+Base noise: NoiseConfig(label_noise=0.1, outlier_rate=0.1, feature_noise=0.5, outlier_scale=4.0, outlier_flips_label=False).
+Fixed C: 1.0; delta=0.5; KNN k=7; epsilon=0.1; gamma=2.0.
+Training scaler fitted ONLY to corrupted training data; test untouched.
+Weights are mean-normalized to 1, preventing implicit C shrinkage.
+Four methods differ only in loss and/or KNN weighting; hinge and Huber
+use different numerical solvers (SVC vs L-BFGS-B).
+In isolated sweeps the two other noise types are turned off.
+The optional CV experiment assumes CLEAN validation labels exist.
+Huberized hinge is established, not newly invented here.
+CIs describe repeated random splits of the same dataset; do not overclaim
+independent-sample statistical significance or universal superiority.
+
+Loss alone: Huber - Hinge: +2.018 +/- 1.325 pp
+KNN alone: Weighted Hinge - Hinge: +1.930 +/- 1.503 pp
+Loss with KNN: RWH - Weighted Hinge: +0.614 +/- 0.517 pp
+KNN with Huber: RWH - Huber: +0.526 +/- 1.262 pp
+Combined: RWH - Hinge: +2.544 +/- 1.605 pp
+Interaction (difference-in-differences): -1.404 +/- 1.262 pp
