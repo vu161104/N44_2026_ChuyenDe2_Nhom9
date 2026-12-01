@@ -161,6 +161,7 @@ Tất cả được lưu trong `report_output_ablation/`.
 
 ## Nhóm thực hiện
 | Tên | MSSV |
+|---|---|
 | Trần Anh Toàn | 106220237 |
 | Trịnh Minh Việt | 106220241 |
 | Trần Lê Long Vũ | 106220242 |
