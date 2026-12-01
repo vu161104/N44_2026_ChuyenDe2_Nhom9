@@ -159,11 +159,8 @@ Tất cả được lưu trong `report_output_ablation/`.
 
 ---
 
-## Lưu ý khi diễn giải
-
-- Khoảng tin cậy 95% là mô tả cho nhiều lần split ngẫu nhiên **của cùng một dataset**, không phải các cohort độc lập, nên không nên coi là kiểm định ý nghĩa thống kê đầy đủ.
-- Hinge dùng solver `SVC` còn Huber dùng L-BFGS-B, nên **thời gian chạy chỉ mang tính tham khảo**, không phải so sánh nhân quả.
-- Ranh giới quyết định 2D ở `fig2` được fit lại trên PCA 2D để minh họa. Mọi điểm số chính được tính trong **không gian đặc trưng gốc**.
-- Thí nghiệm `--tune` giả định có nhãn validation sạch (oracle), điều không phải lúc nào cũng thực tế.
-- Huberized hinge là kỹ thuật đã có sẵn, không phải đề xuất mới của dự án này.
-- Việc kết hợp nhiều thành phần không đảm bảo mô hình tốt hơn, nên cần đọc các hiệu ứng ablation và tương tác thay vì chỉ nhìn mô hình kết hợp.
+## Nhóm thực hiện
+| Tên | MSSV |
+| Trần Anh Toàn | 106220237 |
+| Trịnh Minh Việt | 106220241 |
+| Trần Lê Long Vũ | 106220242 |
