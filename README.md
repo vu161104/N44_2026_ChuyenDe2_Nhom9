@@ -1,4 +1,4 @@
-# Chuyen_de_2: SVM cho dữ liệu nhiễu, thí nghiệm ablation Loss × KNN Weighting
+# Báo cáo cuối kì Chuyên Đề 2: SVM cho dữ liệu nhiễu, thí nghiệm ablation Loss × KNN Weighting
 
 Dự án nghiên cứu cách **cải thiện hàm loss của SVM khi phân loại dữ liệu có nhiễu**. Thay vì chỉ so sánh "phương pháp cũ" với "phương pháp đề xuất", dự án thiết kế một thí nghiệm **ablation 2×2 có kiểm soát** để tách riêng đóng góp của từng thành phần:
 
@@ -19,8 +19,9 @@ Cả bốn mô hình dùng **cùng một C, cùng split train/test, cùng scaler
 
 ```
 Chuyen_de_2/
-├── svm_optimized_ablation.py   # Toàn bộ code thí nghiệm
-├── report_output_ablation/     # Kết quả: CSV, biểu đồ, ghi chú thí nghiệm
+├── svm_optimized_ablation.py   # Source code
+├── report_output_ablation/     # Kết quả: CSV, biểu đồ, ...
+├── FinalTerm_Report.pdf        # Báo cáo
 └── README.md
 ```
 
